@@ -1,10 +1,4 @@
 #include <stdio.h>
-int ok(int x[],int n,int i){int c=0;
-	for(int j=0;j<n;j++){
-		if(j!=x[i])printf("%d",j);
-			}
-			return c;
-}
 int main(){
 	int n,x[10000];
 	scanf("%d",&n);
